@@ -416,8 +416,7 @@ The developer component is genuinely small for Phase 2. The hard part — clinic
 ---
 
 ## 9. Mockups
-
-See `/mockups/drug_chart_example.png` for the current version of the chart.
+<img width="3632" height="4646" alt="drug_chart_example_1" src="https://github.com/user-attachments/assets/d195af81-1bd9-4de3-807e-306a77434d72" />
 
 **Current chart layout:**
 - **Top section**: Medication timeline (Gantt chart), with one row per drug, bars spanning start-to-stop dates against a day-relative timeline (Day 0 = rash onset), and clinical event annotations
